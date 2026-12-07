@@ -3,7 +3,7 @@
 html { scroll-behavior: smooth; }
 body {
   font-family: 'Poppins', sans-serif;
-  color: #c3b653;
+  color: #e9e9e2;
   background: #b4dae6;
   line-height: 1.6;
 }
@@ -13,7 +13,7 @@ a { text-decoration: none; color: inherit; }
 
 /* ===== VARIABLES ===== */
 :root {
-  --gold: #c9a76f;
+  --gold: #322208;
   --gold-dark: #a8874f;
   --rose: #db9ad7;
   --dark: #1a1a1a;
