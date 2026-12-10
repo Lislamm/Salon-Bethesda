@@ -3,8 +3,8 @@
 html { scroll-behavior: smooth; }
 body {
   font-family: 'Poppins', sans-serif;
-  color: #e9e9e2;
-  background: #b4dae6;
+  color: #838313;
+  background: #a4bdc6;
   line-height: 1.6;
 }
 img { max-width: 100%; display: block; }
@@ -13,12 +13,12 @@ a { text-decoration: none; color: inherit; }
 
 /* ===== VARIABLES ===== */
 :root {
-  --gold: #322208;
-  --gold-dark: #a8874f;
+  --gold: #11699f;
+  --gold-dark: #695b42;
   --rose: #db9ad7;
   --dark: #1a1a1a;
-  --light: #95bbca;
-  --shadow: 0 10px 40px rgba(0,0,0,.1);
+  --light: #9bb8c4;
+  --shadow: 0 10px 40px rgba(167, 88, 88, 0.1);
 }
 
 /* ===== NAVBAR ===== */
@@ -35,7 +35,7 @@ a { text-decoration: none; color: inherit; }
 .logo { display: flex; align-items: center; gap: .7rem; color: #fff; font-family: 'Playfair Display', serif; font-size: 1.3rem; }
 .logo img { width: 45px; height: 45px; border-radius: 50%; object-fit: cover; border: 2px solid var(--gold); }
 .nav-links { display: flex; gap: 1.8rem; list-style: none; }
-.nav-links a { color: #fff; font-weight: 400; font-size: .95rem; transition: color .3s; }
+.nav-links a { color: #dedcd8; font-weight: 400; font-size: .95rem; transition: color .3s; }
 .nav-links a:hover { color: var(--gold); }
 .hamburger { display: none; background: none; border: none; color: #fff; font-size: 1.5rem; cursor: pointer; }
 
@@ -44,14 +44,14 @@ a { text-decoration: none; color: inherit; }
   min-height: 100vh;
   background: url('../assets/img/galeria/hero-bg.jpg') center/cover no-repeat fixed;
   display: flex; align-items: center; justify-content: center;
-  text-align: center; position: relative; color: #e0ba32f0;
+  text-align: center; position: relative; color: #e2b40ef0;
 }
 .hero-overlay { position: absolute; inset: 0; background: linear-gradient(135deg, rgba(0,0,0,.65), rgba(201,167,111,.35)); }
 .hero-content { position: relative; z-index: 2; padding: 2rem; animation: fadeUp 1.2s ease; }
 .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.5rem, 7vw, 5rem); margin-bottom: 1rem; letter-spacing: 2px; }
 .hero p { font-size: clamp(1rem, 2vw, 1.4rem); font-weight: 300; margin-bottom: 2rem; }
 .hero-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
-.scroll-down { position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%); color: #fff; font-size: 1.5rem; animation: bounce 2s infinite; }
+.scroll-down { position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%); color: #5a0606; font-size: 1.5rem; animation: bounce 2s infinite; }
 
 /* ===== BOTONES ===== */
 .btn {
@@ -92,8 +92,8 @@ a { text-decoration: none; color: inherit; }
 /* ===== SERVICIOS ===== */
 .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; }
 .service-card {
-  background: #fff; padding: 2.5rem 1.5rem; border-radius: 20px;
-  text-align: center; box-shadow: 0 5px 25px rgba(0,0,0,.06);
+  background: #9db7bf; padding: 2.5rem 1.5rem; border-radius: 20px;
+  text-align: center; box-shadow: 0 5px 25px rgba(111, 134, 141, 0.06);
   transition: all .4s; border-top: 3px solid transparent;
 }
 .service-card:hover { transform: translateY(-10px); border-top-color: var(--gold); box-shadow: var(--shadow); }
@@ -123,7 +123,7 @@ a { text-decoration: none; color: inherit; }
 
 /* ===== FORMULARIO CITAS ===== */
 .cita-form {
-  max-width: 700px; margin: 0 auto; background: #fff;
+  max-width: 700px; margin: 0 auto; background: #a9c1c8;
   padding: 2.5rem; border-radius: 20px; box-shadow: var(--shadow);
 }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
@@ -379,3 +379,30 @@ a { text-decoration: none; color: inherit; }
   .price-row { flex-direction: column; align-items: flex-start; gap: 0.15rem; }
   .price-row .prices { text-align: left; }
 }
+
+/* Estilo para cada fila de precio */
+.price-row {
+    display: flex;
+    justify-content: space-between; /* Esto empuja el texto a la izquierda y el precio a la derecha */
+    align-items: baseline; /* Alinea el texto y el precio por la base */
+    margin-bottom: 10px; /* Espacio entre cada servicio */
+    gap: 15px; /* Evita que el texto y el precio se peguen si son muy largos */
+}
+
+/* Estilo para el nombre del servicio */
+.price-name {
+    color: #555; /* Un gris oscuro, ajústalo al color de tu web */
+    font-size: 14px; /* Ajusta según necesites */
+    /* Si quieres que los puntitos de relleno aparezcan, descomenta la siguiente línea */
+    /* flex-grow: 1; */ 
+}
+
+/* Estilo para el precio */
+.price-value {
+    font-weight: bold; /* Hace que el precio resalte */
+    color: #333; /* Un color más oscuro para el precio */
+    font-size: 14px;
+    white-space: nowrap; /* Evita que el precio se rompa en dos líneas */
+    text-align: right; /* Asegura que el texto del precio esté alineado a la derecha */
+}
+
